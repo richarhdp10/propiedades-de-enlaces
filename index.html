@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demostración de Propiedades de Fuente y Enlaces</title>
+    <style>
+        /* ================================================= */
+        /* === ESTILOS BASE Y PROPIEDADES DE FUENTE === */
+        /* ================================================= */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        h1 {
+            font-family: 'Georgia', serif;
+            font-size: 2.5em;
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #3498db;
+            border-left: 5px solid #3498db;
+            padding-left: 10px;
+            margin-top: 40px;
+        }
+
+        .ejemplo-parrafo {
+            font-weight: 400;
+            font-style: normal;
+            line-height: 1.6;
+        }
+
+        .destacado {
+            font-weight: 700;
+            text-decoration: underline;
+            color: #c0392b;
+        }
+
+        .mayusculas {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 900;
+            font-size: 0.9em;
+            color: #8e44ad;
+        }
+        
+        /* ================================================= */
+        /* === ESTADOS DE LOS ENLACES (a:link, etc.) === */
+        /* ================================================= */
+
+        .contenedor-enlaces {
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* 1. a:link - Enlace normal no visitado */
+        a:link {
+            color: #2980b9; /* Azul claro (No Visitado) */
+            text-decoration: none; /* Quitar el subrayado por defecto */
+            font-weight: bold;
+            transition: all 0.3s ease; /* Transición suave para todos los estados */
+            padding: 5px 10px;
+            display: inline-block;
+        }
+
+        /* 2. a:visited - Enlace que el usuario ya ha visitado */
+        a:visited {
+            color: #8e44ad; /* Morado (Visitado) */
+            text-decoration: none;
+        }
+
+        /* 3. a:hover - Cuando el ratón está sobre el enlace */
+        a:hover {
+            color: #c0392b; /* Rojo fuerte */
+            text-decoration: underline; /* Añadir subrayado al pasar el ratón */
+            background-color: #f1c40f; /* Fondo amarillo */
+            border-radius: 3px;
+            transform: scale(1.1); /* Ligeramente más grande */
+        }
+
+        /* 4. a:active - En el momento exacto en que se hace clic (mientras se presiona) */
+        a:active {
+            color: #27ae60; /* Verde */
+            background-color: #34495e; /* Fondo oscuro */
+            border: 1px solid #27ae60;
+            /* No queremos que el usuario lo vea por mucho tiempo, por eso solo se aplica al hacer clic */
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Demostración de Estilos CSS</h1>
+
+    <h2>🎨 Propiedades de Fuente</h2>
+    <p class="ejemplo-parrafo">
+        Este párrafo utiliza <span class="destacado">font-size</span>, <span class="destacado">font-weight</span> y <span class="destacado">line-height</span>. El uso de <span class="mayusculas">text-transform: uppercase y letter-spacing</span> hace que esta sección sea visualmente diferente.
+    </p>
+
+    <hr>
+
+    <h2>🔗 Propiedades de los Enlaces (Pseudo-clases)</h2>
+    <div class="contenedor-enlaces">
+        <p>
+            **1. Enlace No Visitado:** (Se verá azul/rojo al hacer hover) <br>
+            <a href="#demo-enlace-1" target="_self">Enlace de Demostración No Visitado</a>
+        </p>
+        <p>
+            **2. Enlace Visitado:** (Se verá morado/rojo al hacer hover) <br>
+            <a href="https://www.google.com" target="_blank">Enlace Externo (Visitado si ya fuiste a Google)</a>
+        </p>
+        <p>
+            **3. a:hover:** Pasa el ratón por encima de cualquiera de los enlaces para ver el **fondo amarillo y la fuente roja**.
+        </p>
+        <p>
+            **4. a:active:** Haz clic y mantén presionado el ratón brevemente sobre un enlace. Verás un destello de **fondo oscuro y fuente verde** mientras lo mantienes pulsado.
+        </p>
+    </div>
+
+</body>
+</html>
